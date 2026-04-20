@@ -1,0 +1,14 @@
+body{
+    background-image: url(midia/backgroud_body1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 0%;
+    margin: 0%;
+}
+nav{
+    background-color: rgb(228, 233, 159);
+    height: 110px;
+}
+nav,h2{
+    color: aliceblue;
+}
